@@ -1,0 +1,19 @@
+# Build artifacts
+*.o
+*.obj
+OnlineJudge
+build/
+
+# Editor / IDE
+.vscode/
+.vs/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Judge runtime data (created when the server runs)
+vfs_storage/
+command.txt
+*.log
